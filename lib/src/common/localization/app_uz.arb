@@ -1,0 +1,13 @@
+{
+  "@@locale": "uz",
+  "hello": "Salom",
+  "whatToWatch": "Nima ko'rishni istaysiz?",
+  "search": "Qidirish",
+  "home": "Asosiy",
+  "save": "Saqlash",
+  "findMovie": "Filmingizni nomi, toifalari, yillari va boshqalar bo'yicha toping",
+  "noMovie": "Hali film yo'q!",
+  "notFoundMovie": "Kechirasiz, filmni topa olmadik :(",
+  "watchList": "Tomosha ro'yxati",
+  "detail":"Tafsilot"
+}

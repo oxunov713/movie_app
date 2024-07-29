@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+  "hello": "Hello",
+  "whatToWatch": "What do you want to watch?",
+  "search": "Search",
+  "home": "Home",
+  "save": "Save",
+  "findMovie": "Findyour movie by Type title, categories, years, etc",
+  "noMovie": "There is no movie yet!",
+  "notFoundMovie": "We Are Sorry, We Can Can Not Find The Movie :(",
+  "watchList":"Watch List",
+  "detail":"Detail"
+}
