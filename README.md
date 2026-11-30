@@ -1,16 +1,28 @@
-# movie_app
+# Movie App
 
-A new Flutter project.
+Browse popular movies, search, and keep a watch list. Data comes from [The Movie Database (TMDB)](https://www.themoviedb.org/).
 
-## Getting Started
+- Popular movies with pagination
+- Search by title
+- Movie details: poster, rating, overview, release date
+- Watch list saved on the device with sqflite, so it works offline
+- English and Uzbek
 
-This project is a starting point for a Flutter application.
+## Stack
 
-A few resources to get you started if this is your first Flutter project:
+Flutter, dio, sqflite, cached_network_image, connectivity_plus, shared_preferences.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+lib/src/
+  common/    API client, models, constants, localization, styles
+  feature/   popular_movies, search, detail, watch_list
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Running
+
+You need a free TMDB API key (themoviedb.org → Settings → API):
+
+```bash
+flutter pub get
+flutter run --dart-define=TMDB_API_KEY=your_key
+```
