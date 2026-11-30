@@ -15,7 +15,6 @@ class PopularRepository implements IPopularRepository {
   Future<List<MovieModel>> getMovies(int page) async {
     final response = await ApiService.request(
       ApiConst.popularPath,
-      authToken: "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3ZDQ4NDBhY2Q5ZTE2ZWVjMGE4ZTM2OWVmYTZjYTc5MyIsIm5iZiI6MTcyMjI2NDAwNi4xMzQyOTUsInN1YiI6IjY2YTdhMDFjNzc5MTE0NzlkZDAyNzRkZiIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.dVor_RRhHzWqlv2TmFjfA-9cGjZxvMhHmVxvdXU73yk",
       queryParameters: {
         ...ApiConst.pagination(page),
         ...ApiConst.regionQuery,
